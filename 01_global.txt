@@ -38,7 +38,7 @@
 ! Firefox
 @@||detectportal.firefox.com^
 ! Xiaomi / Huawei / Oppo-Realme / Vivo (tên host theo hãng, kiểm tra lại bằng Query Log)
-@@||connect.rom.miui.com^
+! @@||connect.rom.miui.com^
 @@||connectivitycheck.platform.hicloud.com^
 @@||conn1.coloros.com^
 @@||conn2.coloros.com^
