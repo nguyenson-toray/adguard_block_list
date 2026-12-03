@@ -89,11 +89,11 @@
 !    thật nhưng chưa chắc không dùng cho video trong chat -> test trước.
 ! #####################################################################
 ! --- Nhật ký (ảnh bài đăng) ---
-||zpsocial*.zadn.vn^$client=10.0.3.0/24,important
+! ||zpsocial*.zadn.vn^$client=10.0.3.0/24,important
 ! --- Story ---
-||zstory*.zadn.vn^$client=10.0.3.0/24,important
+! ||zstory*.zadn.vn^$client=10.0.3.0/24,important
 ! --- Quảng cáo Zalo (Adtima) ---
-||adtima.vn^$client=10.0.3.0/24,important
+! ||adtima.vn^$client=10.0.3.0/24,important
 
 
 ! #####################################################################
